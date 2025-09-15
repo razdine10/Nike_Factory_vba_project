@@ -1,0 +1,29 @@
+# Fichiers temporaires Excel
+~$*.xlsx
+~$*.xlsm
+~$*.xls
+*.tmp
+
+# Fichiers de sauvegarde Excel
+*.xlk
+*.bak
+
+# Fichiers de log
+*.log
+
+# Dossiers système
+.DS_Store
+Thumbs.db
+
+# Fichiers de configuration IDE
+.vscode/
+.idea/
+
+# Fichiers temporaires
+*.temp
+*.swp
+*~
+
+# Dossiers de cache
+__pycache__/
+*.pyc

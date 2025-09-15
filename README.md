@@ -132,8 +132,7 @@ If you haven't configured trusted locations:
 Nike_Factory_VBA/
 ├── Nike_Factory_APP.xlsm     # ← Main file
 ├── Images/                   # ← Images folder REQUIRED
-├── PDF/                      # ← PDF folder REQUIRED
-└── Screenshots/              # ← Documentation screenshots
+└── PDF/                      # ← PDF folder REQUIRED
 ```
 
 **Installation:**
